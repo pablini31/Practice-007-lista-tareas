@@ -1,4 +1,1 @@
-/// A Flutter implementation of the TodosApi that uses local storage.
-library;
-
-export 'src/local_storage_todos_api.dart';
+export 'package:local_storage_todos_api/src/local_storage_todos_api.dart';
